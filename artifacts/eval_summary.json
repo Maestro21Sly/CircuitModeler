@@ -1,0 +1,488 @@
+{
+  "num_examples": 126,
+  "num_predictions": 126,
+  "canonical_problem_type_exact_match_accuracy": 0.8095238095238095,
+  "canonical_topology_exact_match_accuracy": 0.7619047619047619,
+  "canonical_tasks_jaccard_macro": 0.3993795666414714,
+  "canonical_subskills_jaccard_macro": 0.6065854119425548,
+  "canonical_problem_type_confusion": [
+    {
+      "gold": "small_signal_analysis",
+      "pred": "small_signal_analysis",
+      "count": 51
+    },
+    {
+      "gold": "transfer_curve_analysis",
+      "pred": "transfer_curve_analysis",
+      "count": 24
+    },
+    {
+      "gold": "current_mirror_analysis",
+      "pred": "current_mirror_analysis",
+      "count": 12
+    },
+    {
+      "gold": "frequency_response_analysis",
+      "pred": "frequency_response_analysis",
+      "count": 11
+    },
+    {
+      "gold": "transfer_curve_analysis",
+      "pred": "small_signal_analysis",
+      "count": 8
+    },
+    {
+      "gold": "small_signal_analysis",
+      "pred": "transfer_curve_analysis",
+      "count": 5
+    },
+    {
+      "gold": "current_mirror_analysis",
+      "pred": "small_signal_analysis",
+      "count": 4
+    },
+    {
+      "gold": "device_physics",
+      "pred": "device_physics",
+      "count": 3
+    },
+    {
+      "gold": "frequency_response_analysis",
+      "pred": "small_signal_analysis",
+      "count": 3
+    },
+    {
+      "gold": "small_signal_analysis",
+      "pred": "frequency_response_analysis",
+      "count": 2
+    },
+    {
+      "gold": "transfer_curve_analysis",
+      "pred": "bias_analysis",
+      "count": 1
+    },
+    {
+      "gold": "bias_analysis",
+      "pred": "bias_analysis",
+      "count": 1
+    },
+    {
+      "gold": "transfer_curve_analysis",
+      "pred": "current_mirror_analysis",
+      "count": 1
+    }
+  ],
+  "canonical_topology_confusion": [
+    {
+      "gold": "common_source",
+      "pred": "common_source",
+      "count": 20
+    },
+    {
+      "gold": "inverter_or_logic_gate",
+      "pred": "inverter_or_logic_gate",
+      "count": 17
+    },
+    {
+      "gold": "differential_pair",
+      "pred": "differential_pair",
+      "count": 17
+    },
+    {
+      "gold": "multistage_amplifier",
+      "pred": "multistage_amplifier",
+      "count": 12
+    },
+    {
+      "gold": "follower",
+      "pred": "follower",
+      "count": 12
+    },
+    {
+      "gold": "generic_device_case",
+      "pred": "current_mirror",
+      "count": 5
+    },
+    {
+      "gold": "common_emitter",
+      "pred": "common_emitter",
+      "count": 4
+    },
+    {
+      "gold": "differential_pair",
+      "pred": "current_mirror",
+      "count": 4
+    },
+    {
+      "gold": "mos_capacitor",
+      "pred": "mos_capacitor",
+      "count": 3
+    },
+    {
+      "gold": "generic_device_case",
+      "pred": "generic_device_case",
+      "count": 3
+    },
+    {
+      "gold": "current_mirror",
+      "pred": "current_mirror",
+      "count": 3
+    },
+    {
+      "gold": "cascode",
+      "pred": "cascode",
+      "count": 3
+    },
+    {
+      "gold": "common_source",
+      "pred": "common_gate_or_base",
+      "count": 2
+    },
+    {
+      "gold": "differential_pair",
+      "pred": "common_emitter",
+      "count": 2
+    },
+    {
+      "gold": "differential_pair",
+      "pred": "multistage_amplifier",
+      "count": 2
+    },
+    {
+      "gold": "common_gate_or_base",
+      "pred": "common_gate_or_base",
+      "count": 2
+    },
+    {
+      "gold": "generic_device_case",
+      "pred": "common_gate_or_base",
+      "count": 1
+    },
+    {
+      "gold": "common_emitter",
+      "pred": "common_gate_or_base",
+      "count": 1
+    },
+    {
+      "gold": "inverter_or_logic_gate",
+      "pred": "common_gate_or_base",
+      "count": 1
+    },
+    {
+      "gold": "generic_device_case",
+      "pred": "common_emitter",
+      "count": 1
+    },
+    {
+      "gold": "multistage_amplifier",
+      "pred": "follower",
+      "count": 1
+    },
+    {
+      "gold": "generic_device_case",
+      "pred": "follower",
+      "count": 1
+    },
+    {
+      "gold": "follower",
+      "pred": "common_emitter",
+      "count": 1
+    },
+    {
+      "gold": "current_mirror",
+      "pred": "differential_pair",
+      "count": 1
+    },
+    {
+      "gold": "generic_device_case",
+      "pred": "multistage_amplifier",
+      "count": 1
+    },
+    {
+      "gold": "cascode",
+      "pred": "current_mirror",
+      "count": 1
+    },
+    {
+      "gold": "common_source",
+      "pred": "multistage_amplifier",
+      "count": 1
+    },
+    {
+      "gold": "follower",
+      "pred": "multistage_amplifier",
+      "count": 1
+    },
+    {
+      "gold": "common_source",
+      "pred": "current_mirror",
+      "count": 1
+    },
+    {
+      "gold": "common_emitter",
+      "pred": "cascode",
+      "count": 1
+    },
+    {
+      "gold": "differential_pair",
+      "pred": "common_gate_or_base",
+      "count": 1
+    }
+  ],
+  "most_frequent_missing_canonical_tasks": [
+    {
+      "label": "construct_small_signal_model",
+      "count": 25
+    },
+    {
+      "label": "determine_operating_region",
+      "count": 12
+    },
+    {
+      "label": "analyze_transfer_curve",
+      "count": 9
+    },
+    {
+      "label": "compute_transconductance",
+      "count": 7
+    },
+    {
+      "label": "derive_voltage_gain",
+      "count": 7
+    },
+    {
+      "label": "compare_device_behavior",
+      "count": 5
+    },
+    {
+      "label": "identify_node_voltages",
+      "count": 4
+    },
+    {
+      "label": "perform_half_circuit_analysis",
+      "count": 4
+    },
+    {
+      "label": "analyze_frequency_response",
+      "count": 2
+    },
+    {
+      "label": "analyze_current_mirror",
+      "count": 2
+    },
+    {
+      "label": "compute_cmrr",
+      "count": 2
+    },
+    {
+      "label": "size_device_parameters",
+      "count": 1
+    },
+    {
+      "label": "compute_power_dissipation",
+      "count": 1
+    }
+  ],
+  "most_frequent_extra_canonical_tasks": [
+    {
+      "label": "determine_operating_region",
+      "count": 46
+    },
+    {
+      "label": "find_output_resistance",
+      "count": 45
+    },
+    {
+      "label": "find_bias_voltage",
+      "count": 42
+    },
+    {
+      "label": "find_input_resistance",
+      "count": 39
+    },
+    {
+      "label": "derive_voltage_gain",
+      "count": 33
+    },
+    {
+      "label": "find_bias_resistor",
+      "count": 31
+    },
+    {
+      "label": "identify_node_voltages",
+      "count": 29
+    },
+    {
+      "label": "compute_noise_margins",
+      "count": 21
+    },
+    {
+      "label": "size_device_parameters",
+      "count": 14
+    },
+    {
+      "label": "construct_small_signal_model",
+      "count": 10
+    },
+    {
+      "label": "find_differential_gain",
+      "count": 9
+    },
+    {
+      "label": "compare_device_behavior",
+      "count": 8
+    },
+    {
+      "label": "analyze_transfer_curve",
+      "count": 7
+    },
+    {
+      "label": "analyze_current_mirror",
+      "count": 6
+    },
+    {
+      "label": "compute_transconductance",
+      "count": 6
+    },
+    {
+      "label": "find_common_mode_gain",
+      "count": 6
+    },
+    {
+      "label": "perform_half_circuit_analysis",
+      "count": 4
+    },
+    {
+      "label": "compute_power_dissipation",
+      "count": 3
+    },
+    {
+      "label": "analyze_frequency_response",
+      "count": 2
+    },
+    {
+      "label": "compute_cmrr",
+      "count": 1
+    }
+  ],
+  "most_frequent_missing_canonical_subskills": [
+    {
+      "label": "reduce_resistive_network",
+      "count": 31
+    },
+    {
+      "label": "build_small_signal_equivalent",
+      "count": 30
+    },
+    {
+      "label": "relate_gain_to_transconductance_and_load",
+      "count": 23
+    },
+    {
+      "label": "identify_operating_region_constraints",
+      "count": 19
+    },
+    {
+      "label": "solve_device_equations",
+      "count": 18
+    },
+    {
+      "label": "differentiate_charge_capacitance_relation",
+      "count": 13
+    },
+    {
+      "label": "apply_dc_bias_equations",
+      "count": 12
+    },
+    {
+      "label": "apply_half_circuit_symmetry",
+      "count": 8
+    },
+    {
+      "label": "identify_load_path",
+      "count": 3
+    },
+    {
+      "label": "analyze_logic_threshold_conditions",
+      "count": 1
+    },
+    {
+      "label": "derive_small_signal_parameters",
+      "count": 1
+    },
+    {
+      "label": "apply_current_mirror_constraints",
+      "count": 1
+    },
+    {
+      "label": "trace_tail_source_behavior",
+      "count": 1
+    }
+  ],
+  "most_frequent_extra_canonical_subskills": [
+    {
+      "label": "derive_small_signal_parameters",
+      "count": 58
+    },
+    {
+      "label": "identify_load_path",
+      "count": 53
+    },
+    {
+      "label": "map_device_terminals_to_nodes",
+      "count": 30
+    },
+    {
+      "label": "identify_operating_region_constraints",
+      "count": 24
+    },
+    {
+      "label": "identify_input_output_nodes",
+      "count": 22
+    },
+    {
+      "label": "apply_dc_bias_equations",
+      "count": 19
+    },
+    {
+      "label": "reduce_resistive_network",
+      "count": 17
+    },
+    {
+      "label": "build_small_signal_equivalent",
+      "count": 9
+    },
+    {
+      "label": "solve_device_equations",
+      "count": 7
+    },
+    {
+      "label": "trace_tail_source_behavior",
+      "count": 7
+    },
+    {
+      "label": "relate_gain_to_transconductance_and_load",
+      "count": 6
+    },
+    {
+      "label": "analyze_logic_threshold_conditions",
+      "count": 5
+    },
+    {
+      "label": "apply_half_circuit_symmetry",
+      "count": 5
+    },
+    {
+      "label": "apply_current_mirror_constraints",
+      "count": 4
+    },
+    {
+      "label": "differentiate_charge_capacitance_relation",
+      "count": 2
+    },
+    {
+      "label": "derive_time_constant_or_bandwidth",
+      "count": 1
+    }
+  ]
+}
