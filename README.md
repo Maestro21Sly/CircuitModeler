@@ -73,7 +73,3 @@ The benchmark and retrieval data were derived from course and textbook material,
 | `scripts/` | Command-line tools and experiments |
 | `tests/` | Netlist and numerical checks |
 | `docs/` | Technical report and label definitions |
-
-## Credits
-
-See [ATTRIBUTION.md](ATTRIBUTION.md) for sources, tools and references.
