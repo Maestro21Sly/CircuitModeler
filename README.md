@@ -2,7 +2,7 @@
 
 CircuitModeler takes a microelectronics question written in plain English, works out which type of circuit it describes, builds a symbolic model, and explains the solution step by step. Supported circuits also get numerical analysis with interactive plots.
 
-I built it as a solo project. It began as my final project for CS 372 at Duke University.
+I built it as a solo project. It began as my final project for CS 372 at Duke University. I have since expanded it with a numerical simulation engine and deeper circuit analysis.
 
 ## What it does
 
