@@ -1,0 +1,28 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.venv_cluster/
+.venv_vlm/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local app state.
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Keep local model downloads out of the repo, but preserve documentation.
+models/*
+!models/README.md
+
+# Secrets and local environment files.
+.env
+.env.*
+# ...but keep the non-secret template that documents the variable names.
+!.env.example

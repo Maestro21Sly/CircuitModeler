@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "source_file",
+    "source_path",
+    "document_type",
+    "page_start",
+    "page_end",
+    "question_text",
+    "candidate_type",
+    "needs_manual_review"
+  ],
+  "properties": {
+    "id": {"type": "string"},
+    "source_file": {"type": "string"},
+    "source_path": {"type": "string"},
+    "document_type": {"type": "string"},
+    "page_start": {"type": "integer"},
+    "page_end": {"type": "integer"},
+    "question_text": {"type": "string"},
+    "candidate_type": {"type": "string"},
+    "needs_manual_review": {"type": "boolean"},
+    "heuristic_score": {"type": "integer"},
+    "heuristic_signals": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  }
+}
+

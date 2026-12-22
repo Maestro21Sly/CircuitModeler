@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "source_file",
+    "source_path",
+    "document_type",
+    "page_start",
+    "page_end",
+    "topic_hint",
+    "text",
+    "word_count"
+  ],
+  "properties": {
+    "id": {"type": "string"},
+    "source_file": {"type": "string"},
+    "source_path": {"type": "string"},
+    "document_type": {"type": "string"},
+    "page_start": {"type": "integer"},
+    "page_end": {"type": "integer"},
+    "topic_hint": {"type": "string"},
+    "text": {"type": "string"},
+    "word_count": {"type": "integer"}
+  }
+}
+

@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "question_text",
+    "source_file",
+    "source_path",
+    "document_type",
+    "page_start",
+    "page_end",
+    "analysis_type",
+    "known_parameters",
+    "requested_outputs",
+    "assumptions",
+    "required_symbolic_elements",
+    "notes"
+  ],
+  "properties": {
+    "id": {"type": "string"},
+    "question_text": {"type": "string"},
+    "source_file": {"type": "string"},
+    "source_path": {"type": "string"},
+    "document_type": {"type": "string"},
+    "page_start": {"type": "integer"},
+    "page_end": {"type": "integer"},
+    "device_family": {"type": ["string", "null"]},
+    "topology": {"type": ["string", "null"]},
+    "analysis_type": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "known_parameters": {"type": "object"},
+    "requested_outputs": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "required_symbolic_elements": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "notes": {"type": "string"}
+  }
+}
+

@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "required": ["source_file", "source_path", "document_type", "num_pages", "pages"],
+  "properties": {
+    "source_file": {"type": "string"},
+    "source_path": {"type": "string"},
+    "document_type": {"type": "string"},
+    "num_pages": {"type": "integer"},
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["page_num", "text", "raw_text"],
+        "properties": {
+          "page_num": {"type": "integer"},
+          "text": {"type": "string"},
+          "raw_text": {"type": "string"}
+        }
+      }
+    }
+  }
+}
+
